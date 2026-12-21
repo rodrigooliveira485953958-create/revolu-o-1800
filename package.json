@@ -6,6 +6,6 @@
     "start": "node server.js"
   },
   "dependencies": {
-    "peer": "^0.9.0"
+    "peer": "latest"
   }
 }
