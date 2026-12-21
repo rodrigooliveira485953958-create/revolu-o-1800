@@ -1,0 +1,5 @@
+app = "revolu-o-1800"
+
+[http_service]
+internal_port = 9000
+force_https = true
